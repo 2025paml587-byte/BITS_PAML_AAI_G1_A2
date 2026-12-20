@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-20T19:09:05.731681+00:00", "server": "mcp-deployment", "tool": "rollback", "decision": "DENIED_MISSING_APPROVAL", "service": "payments-api", "target_version": "v2.13.9", "incident_id": "INC-01", "approved_by": ""}
