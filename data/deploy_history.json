@@ -1,0 +1,52 @@
+[
+  {
+    "deploy_id": "DEPLOY-211",
+    "service": "payments-api",
+    "version": "v2.1.1",
+    "previous_version": "v2.1.0",
+    "timestamp": "2026-12-20T01:00:00Z",
+    "author": "ci-bot",
+    "change_summary": "Added promo discount parser to checkout flow",
+    "status": "ACTIVE"
+  },
+  {
+    "deploy_id": "DEPLOY-210",
+    "service": "payments-api",
+    "version": "v2.1.0",
+    "previous_version": "v2.0.9",
+    "timestamp": "2026-12-18T14:00:00Z",
+    "author": "ci-bot",
+    "change_summary": "Stable payment gateway release",
+    "status": "HEALTHY_BASELINE"
+  },
+  {
+    "deploy_id": "DEPLOY-302",
+    "service": "auth-service",
+    "version": "v3.0.2",
+    "previous_version": "v3.0.1",
+    "timestamp": "2026-12-20T01:35:00Z",
+    "author": "ci-bot",
+    "change_summary": "Updated JWT_ISSUER_URI environment variable",
+    "status": "ACTIVE"
+  },
+  {
+    "deploy_id": "DEPLOY-200",
+    "service": "billing-worker",
+    "version": "v2.0.0",
+    "previous_version": "v1.9.4",
+    "timestamp": "2026-12-20T01:45:00Z",
+    "author": "ci-bot",
+    "change_summary": "Enabled in-memory PDF invoice caching",
+    "status": "ACTIVE"
+  },
+  {
+    "deploy_id": "DEPLOY-410",
+    "service": "search-service",
+    "version": "v4.1.0",
+    "previous_version": "v4.0.8",
+    "timestamp": "2026-12-15T10:00:00Z",
+    "author": "ci-bot",
+    "change_summary": "Routine dependency bump (stable for 5 days)",
+    "status": "HEALTHY_BASELINE"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "orders-service": {
+    "evidence_id": "A2A-DB-02",
+    "slow_query_fingerprint": "SELECT * FROM orders WHERE customer_id = $1 ORDER BY created_at DESC",
+    "avg_exec_time_ms": 4320,
+    "lock_contention_detected": false,
+    "missing_index_suggestion": "CREATE INDEX CONCURRENTLY idx_orders_cust_created ON orders(customer_id, created_at DESC);",
+    "findings_summary": "Sequential scan across 18M rows in orders table saturating all 100 DB connections."
+  },
+  "inventory-api": {
+    "evidence_id": "A2A-DB-04",
+    "slow_query_fingerprint": "UPDATE inventory_items SET reserved = reserved + $1 WHERE sku_id = $2",
+    "avg_exec_time_ms": 2950,
+    "lock_contention_detected": true,
+    "missing_index_suggestion": "Sort SKU IDs deterministically before batch row locking to eliminate circular deadlocks.",
+    "findings_summary": "Circular row-level lock deadlocks detected between checkout workers and batch stock sync."
+  }
+}
