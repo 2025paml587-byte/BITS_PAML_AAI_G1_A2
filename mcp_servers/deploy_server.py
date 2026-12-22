@@ -176,11 +176,14 @@ def rollback(
         deploy_id=rollback_deploy_id,
         service=service,
         version=target_version,
+        previous_version=previous_active,
         timestamp=now_iso,
-        author=f"rollback-bot (approved_by={approver})",
+        author=f"rollback-bot (approved by {approver})",
         status="ACTIVE",
-        commit_summary=f"ROLLBACK from {previous_active} to {target_version} [{incident_id}]: {reason}",
+        change_summary=f"ROLLBACK from {previous_active} to {target_version} [{incident_id}]: {reason}",
     )
+
+
     service_deploys.insert(0, new_record.model_dump())
     _save_deploys(store)
 

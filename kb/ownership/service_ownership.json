@@ -4,8 +4,16 @@
     "source_type": "ownership",
     "service": "payments-api",
     "version": "v2.1.1",
+    "alert_type": "all",
+    "title": "Service Ownership - Payments API",
     "owner_team": "Checkout Core SRE",
+    "oncall_lead": "Kiran_SRE",
     "tier": "Tier-1",
+    "sla_p95_ms": 250,
+    "dependencies": [
+      "postgres-payments",
+      "stripe-gateway"
+    ],
     "oncall_slack": "#oncall-payments"
   },
   {
@@ -13,17 +21,100 @@
     "source_type": "ownership",
     "service": "orders-service",
     "version": "v1.4.0",
+    "alert_type": "all",
+    "title": "Service Ownership - Orders Service",
     "owner_team": "Order Fulfillment SRE",
+    "oncall_lead": "Chetan_SRE",
     "tier": "Tier-1",
+    "sla_p95_ms": 300,
+    "dependencies": [
+      "postgres-orders",
+      "inventory-api"
+    ],
     "oncall_slack": "#oncall-orders"
+  },
+  {
+    "doc_id": "OWN-AUTH",
+    "source_type": "ownership",
+    "service": "auth-service",
+    "version": "v3.0.2",
+    "alert_type": "all",
+    "title": "Service Ownership - Auth Service",
+    "owner_team": "Identity & Access SRE",
+    "oncall_lead": "Anisha_SRE",
+    "tier": "Tier-1",
+    "sla_p95_ms": 150,
+    "dependencies": [
+      "redis-sessions",
+      "oidc-idp"
+    ],
+    "oncall_slack": "#oncall-auth"
+  },
+  {
+    "doc_id": "OWN-INV",
+    "source_type": "ownership",
+    "service": "inventory-api",
+    "version": "v1.8.0",
+    "alert_type": "all",
+    "title": "Service Ownership - Inventory API",
+    "owner_team": "Warehouse & Stock SRE",
+    "oncall_lead": "Sourav_SRE",
+    "tier": "Tier-2",
+    "sla_p95_ms": 400,
+    "dependencies": [
+      "postgres-inventory"
+    ],
+    "oncall_slack": "#oncall-inventory"
+  },
+  {
+    "doc_id": "OWN-BILL",
+    "source_type": "ownership",
+    "service": "billing-worker",
+    "version": "v2.0.0",
+    "alert_type": "all",
+    "title": "Service Ownership - Billing Worker",
+    "owner_team": "FinOps & Invoicing SRE",
+    "oncall_lead": "Sourav_SRE",
+    "tier": "Tier-2",
+    "sla_p95_ms": 1000,
+    "dependencies": [
+      "postgres-billing",
+      "s3-invoices"
+    ],
+    "oncall_slack": "#oncall-billing"
   },
   {
     "doc_id": "OWN-SRCH",
     "source_type": "ownership",
     "service": "search-service",
     "version": "v4.1.0",
+    "alert_type": "all",
+    "title": "Service Ownership - Search Service",
     "owner_team": "Discovery & Search SRE",
+    "oncall_lead": "Chetan_SRE",
     "tier": "Tier-2",
+    "sla_p95_ms": 350,
+    "dependencies": [
+      "elasticsearch-prod-cluster",
+      "redis-search-cache"
+    ],
     "oncall_slack": "#oncall-search"
+  },
+  {
+    "doc_id": "OWN-NOTIF",
+    "source_type": "ownership",
+    "service": "notifications-api",
+    "version": "v1.2.0",
+    "alert_type": "all",
+    "title": "Service Ownership - Notifications API",
+    "owner_team": "Messaging & Alerts SRE",
+    "oncall_lead": "Anisha_SRE",
+    "tier": "Tier-3",
+    "sla_p95_ms": 200,
+    "dependencies": [
+      "kafka-notifications",
+      "sendgrid-relay"
+    ],
+    "oncall_slack": "#oncall-notifications"
   }
 ]
