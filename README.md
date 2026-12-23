@@ -58,7 +58,7 @@ pytest tests/test_rag.py tests/test_mcp_servers.py -v
 | `rag/` (`router.py`, `retriever.py`, `grader.py`, `engine.py`) | Role 1 (Kiran) | Hybrid BM25 + TF-IDF Agentic RAG with relevance grading (`>= 0.45`), query rewriting & abstention |
 | `mcp_servers/obs_server.py` | Role 1 (Kiran) | MCP Server 1 (`READ-ONLY`): `get_metrics`, `query_logs` |
 | `mcp_servers/deploy_server.py` | Role 1 (Kiran) | MCP Server 2 (`READ` + `PRIVILEGED_WRITE`): `list_deploys`, HITL-gated `rollback` + JSONL audit |
-| `orchestrator/`, `app.py` | Role 2 (TBD) | 8-stage cyclic state machine (`<= 3` loops), MCP/A2A clients, postmortem generator & Streamlit UI |
+| `orchestrator/`, `app.py` | Role 2 (Chetan Raghav) | 8-stage cyclic state machine (`<= 3` loops), MCP/A2A clients, postmortem generator & Streamlit UI |
 | `a2a_db_agent/`, `data/*` (enrichment) | Role 3 (TBD) | FastAPI A2A 1.0 Database Specialist microservice (`/.well-known/agent.json`, `/tasks/send`) |
 | `guardrails/`, `tests/eval_benchmark.py` | Role 4 (TBD) | 4-boundary safety interceptor, prompt-injection defense, secret masking & 10-incident SLA benchmark |
 
